@@ -1,0 +1,11 @@
+# Install the CPU build of PyTorch first (see README), then:
+ultralytics
+lapx
+flask
+numpy
+opencv-python
+ncnn
+
+# Tested on a Raspberry Pi 4 Model B (8 GB), Raspberry Pi OS 64-bit, Python 3.13.5 with:
+#   torch 2.15.0+cpu, torchvision 0.29.2+cpu, ultralytics 8.4.235, lapx 0.13.1,
+#   ncnn 1.0.20261020, opencv-python 5.1.0.95, numpy 2.5.4
